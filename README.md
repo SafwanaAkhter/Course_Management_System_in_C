@@ -1,34 +1,60 @@
 # Course Management System
-## Overview
 
-Course Management System is a console-based application developed in C programming. The project provides separate Admin and Student panels to manage courses, semesters, and student information efficiently.
+## Project Description
+Course Management System is a console-based application developed in C programming. This project was created during my first semester and serves as my first university project. It helps manage student, course, and semester information through separate Admin and Student panels.
 
-Features
-Admin Login Authentication
-Student CRUD Operations (Add, Update, Delete, View)
-Course Management
-Semester Management
-Course Registration
-Automatic Fee Calculation Based on Selected Courses
-File Handling for Data Storage
-Technologies Used
-C Programming Language
-File Handling
-Structures
-Functions
-How to Run
+## Features
 
-Compile the source code:
+### Admin Panel
+- Secure Admin Login
+- Add Student
+- Update Student Information
+- Delete Student
+- View Student Records
+- Add Semester
+- Delete Semester
+- View Semester List
+- Add Course
+- Delete Course
+- View Course List
+- Update Admin Credentials
 
-gcc CourseManagementSystem.c -o CMS.exe
+### Student Panel
+- Enter Student Information
+- Select Semester
+- Register Courses
+- View Selected Courses
+- Automatic Credit Calculation
+- Automatic Fee Calculation
 
-Run the executable:
+## Technologies Used
+- C Programming Language
+- File Handling
+- Structures
+- Functions
 
+## Project Structure
+- Admin Module
+- Student Module
+- Course Management
+- Semester Management
+- Payment Calculation System
+- File-Based Data Storage
+
+## How to Run
+
+### Compile
+```bash
+gcc "Course Management System.c" -o CMS.exe
+```
+
+### Execute
+```bash
 CMS.exe
+```
 
-Project Type
-First Semester University Project
-
-Author
-
+## Author
 Safwana Akhter and Team
+
+## Project Type
+First Semester University Project
