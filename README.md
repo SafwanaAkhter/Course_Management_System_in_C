@@ -1,5 +1,5 @@
-Course Management System
-Overview
+# Course Management System
+## Overview
 
 Course Management System is a console-based application developed in C programming. The project provides separate Admin and Student panels to manage courses, semesters, and student information efficiently.
 
