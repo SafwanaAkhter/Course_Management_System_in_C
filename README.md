@@ -1,7 +1,7 @@
 # Course Management System
 
 ## Project Description
-Course Management System is a console-based application developed in C programming. This project was created during my first semester and serves as my first university project. It helps manage student, course, and semester information through separate Admin and Student panels.
+Course Management System is a console-based application developed in C programming. It helps manage student, course, and semester information through separate Admin and Student panels.
 
 ## Features
 
